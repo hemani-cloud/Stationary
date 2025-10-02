@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  
+    <style>
+   
+ body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar ul{
+    list-style: none;
+}
+.navbar li{
+    list-style: none;
+}
+/* Navigation Bar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.logo img{
+  width: 100px;
+  height: 100px;
+  border-radius: 100px;
+  border:3px solid lightblue;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  font-weight: bold;
+  color: black;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+  font-size: 30px;
+  transition: color 0.3s ease;
+}
+
+.nav-links1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  font-weight: bold;
+  color: black;
+}
+
+ .nav-links ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+.nav-links li{
+     list-style: none;
+}
+.checkout-layout {
+  display: flex;
+  gap: 2rem;
+}
+
+.left-section {
+  flex: 1;
+  width: 50%;
+}
+
+.delivery-info,
+.payment-methods {
+  background: #fff;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.delivery-info h2 {
+  margin-bottom: 0.5rem;
+}
+
+.change-btn {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  
+  color:blue;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.instruction-link {
+  display: block;
+  margin-top: 0.5rem;
+  color: #0070f3;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.payment-methods h3 {
+  margin-bottom: 1rem;
+}
+
+.payment-methods label {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.payment-methods img {
+  vertical-align: middle;
+  margin-left: 0.5rem;
+}
+
+.right-summary {
+  position: fixed;
+  right: 2rem;
+  top: 100px;
+  width: 40%;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.right-summary h3 {
+  margin-bottom: 10px;
+}
+
+.right-summary p {
+  margin: 20px;
+  font-size: 20px;
+}
+
+.place-order-btn {
+  margin-top: 1rem;
+  width: 100%;
+  height: 50px;
+  padding: 10px;
+  background-color: rgb(71, 18, 71);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.place-order-btn:hover {
+  background-color: rgb(71, 18, 71);
+}
+
+.card-fields {
+  margin-top: 1rem;
+  display: none;
+}
+
+.card-fields label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.card-fields input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.payment-page {
+  max-width: 600px;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.payment-option {
+  margin-bottom: 2rem;
+}
+
+.payment-option h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.payment-option img {
+  vertical-align: middle;
+}
+
+.payment-details {
+  padding-left: 1.5rem;
+}
+
+.payment-details label {
+  display: block;
+  margin: 1rem 0 0.5rem;
+  font-weight: 600;
+}
+
+.payment-details input[type="text"],
+.payment-details input[type="month"] {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.payment-details input[type="radio"] {
+  margin-right: 0.5rem;
+}
+
+.continue-btn {
+  margin-top: 1.5rem;
+  padding: 0.75rem 2rem;
+  background-color: rgb(71, 18, 71);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.continue-btn:hover {
+  background-color: rgb(71, 18, 71);
+}
+
+.hidden {
+  display: none;
+}
+    </style>
+</head>
+<body>
+      <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/stationarylogo.jpeg" alt="stationarylogo">
+            </a>
+            
+        </div>
+        <h1>TINYMINISO</h1>
+            <ul class="nav-links">
+                <li><a href="cart.html"><i class="bi bi-bag"></i></a></li>
+            </ul>
+    </nav>
+<div class="checkout-layout">
+  <!-- Left Side: Delivery + Payment -->
+  <div class="left-section">
+    <!-- Delivery Info -->
+    <section class="delivery-info">
+      <h2>Delivering To Reena</h2><button class="change-btn">Change</button>
+      <p>Address,City,State,Pincode</p>
+      
+      <a href="#" class="instruction-link">Add Delivery Instruction</a>
+    </section>
+
+    <!-- Payment Methods -->
+  <div class="payment-page">
+    <h3>PAYMENT METHOD</h3>
+    <section class="payment-option">
+        <h3>
+            <input type="radio" name="payment" onclick="showSection('card')" checked>
+            Credit Card or Debit Card
+            <img src="https://img.icons8.com/color/32/visa.png"/>
+            <img src="https://img.icons8.com/color/32/mastercard-logo.png"/>
+            <img src="https://img.icons8.com/color/32/maestro.png"/>
+        </h3>
+
+        <div id="card-section" class="payment-details">
+            <label for="card-number">Card Number</label>
+            <input type="text" id="card-number" placeholder="" maxlength="16">
+
+            <label for="expiry">Expiry Date</label>
+            <input type="month" id="expiry">
+
+            <button class="continue-btn">Continue</button>
+        </div>
+    </section>
+
+  <!-- Net Banking Section -->
+    <section class="payment-option">
+        <h3>
+            <input type="radio" name="payment" onclick="showSection('netbanking')">
+            Net Banking
+        </h3>
+
+        <div id="netbanking-section" class="payment-details hidden">
+            <label><input type="radio" name="bank"> HDFC Bank</label>
+            <label><input type="radio" name="bank"> AXIS Bank</label>
+            <label><input type="radio" name="bank"> IOB Bank</label>
+            <label><input type="radio" name="bank"> Federal Bank</label>
+            <label><input type="radio" name="bank"> ICICI Bank</label>
+
+            <button class="continue-btn">Continue</button>
+        </div>
+    </section>
+
+    <!-- Cash on Delivery Section -->
+    <section class="payment-option">
+        <h3>
+            <input type="radio" name="payment" onclick="showSection('cod')">
+                Cash On Delivery
+        </h3>
+
+        <div id="cod-section" class="payment-details hidden">
+            <p>You can pay in cash when your order is delivered.</p>
+            <button class="continue-btn">Continue</button>
+        </div>
+    </section>
+</div>
+</div>
+
+  <!-- Right Side: Fixed Order Summary -->
+  <aside class="right-summary">
+    <p>ITEMS TOTAL: ₹360.00</p>
+    <p>DELIVERY CHARGES: <strong>FREE</strong></p>
+    <hr>
+    <p><strong>AMOUNT PAYABLE: ₹360.00</strong></p>
+    <p>INCLUSIVE ALL TAXES</p>
+    <a href="placeorder.html">
+    <button class="place-order-btn">PLACE ORDER</button>
+</a>  
+</aside>
+</div>
+<script>
+  function showSection(sectionId) {
+    document.getElementById('card-section').classList.add('hidden');
+    document.getElementById('netbanking-section').classList.add('hidden');
+    document.getElementById('cod-section').classList.add('hidden');
+
+    document.getElementById(sectionId + '-section').classList.remove('hidden');
+  }
+
+  // Show card section by default
+  window.onload = () => showSection('card');
+</script>
+
+</body>
+</html>

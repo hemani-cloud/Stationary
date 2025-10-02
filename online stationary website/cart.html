@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <title>Cart</title>
+    <style>
+                body, ul, li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* Navigation Bar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.logo img{
+  width: 100px;
+  height: 100px;
+  border-radius: 100px;
+  border:3px solid lightblue;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  font-weight: bold;
+  color: black;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+  font-size: 30px;
+  transition: color 0.3s ease;
+}
+
+.nav-links1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  font-weight: bold;
+  color: black;
+}
+
+.nav-links1 li a {
+  text-decoration: none;
+  text-align: center;
+
+  color: black;
+  font-size: 30px;
+  transition: color 0.3s ease;
+}
+h1{
+    text-align: center;
+    color: #65455B;
+}
+.underline{
+    text-align: center;
+    text-decoration: underline;
+    font-size: 20px;
+}
+.underline1{
+    text-decoration: underline;
+    font-size: 20px;
+}
+p{
+    font-size: 20px;
+}
+   /* Basic styling */
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav {
+      display: flex;
+      text-align: center;
+      justify-content: center;
+      align-items: center;
+      font-size: 20px;
+      
+
+    }
+
+    .nav li {
+      position: relative;
+    }
+
+    .nav a {
+      display: block;
+      font-weight: bold;
+      color:black;
+      padding: 12px 20px;
+      text-decoration: none;
+    }
+  /* Dropdown styling */
+    .dropdown {
+      display: none;
+      position: absolute;
+      background-color: antiquewhite;
+      top: 100%;
+      left: 0;
+      min-width: 160px;
+      z-index: 1;
+    }
+
+    .dropdown a {
+      padding: 10px 15px;
+    }
+
+    .nav li:hover .dropdown {
+      display: block;
+    }
+    table{
+        width: 100vw;
+        
+    }
+    label{
+        text-align: center;
+    }
+    .textarea {
+         margin-top: 30px;
+        font-size: 20px;
+        
+}
+.textarea textarea{
+    margin-top: 30px;
+    width: 500px;
+  padding: 0.75rem;
+  font-size: 1rem;
+  resize: vertical;
+
+}
+.order{
+    display: flex;
+    flex-direction: row;   
+}
+.row{
+   width: 50%; 
+  padding: 1rem;
+  border-radius: 6px;
+    text-align: center;
+}
+.checkout{
+    text-align: center;
+    background-color: #65455B;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    width: 150px;
+    height: 40px;
+}
+.footer-rows {
+    display: flex;
+    justify-content: center;
+    
+    gap:40px;
+  padding: 2rem;
+
+}
+
+.footer-row {
+  margin-bottom: 2rem;
+}
+
+.footer-row h3 {
+ 
+  margin-bottom: 1rem;
+  
+}
+
+.footer-row ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-row ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-row ul li a {
+  text-decoration: none;
+  color: #555;
+}
+
+.footer-row ul li a:hover {
+  color: #4a90e2;
+}
+
+.footer-row p {
+  margin: 0.5rem 0;
+  color: #555;
+}
+.bottom{
+    margin: 20px;
+    font-size: 20px;
+    padding: 30px;
+    text-align: right;
+}
+    </style>
+</head>
+<body>
+      <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/stationarylogo.jpeg" alt="stationarylogo">
+            </a>
+            
+        </div>
+        <h1>TINYMINISO</h1>
+            <ul class="nav-links">
+                <li><a href="signin.html"><i class="bi bi-person"></i></a></li>
+                <li><a href="#search"><i class="bi bi-search"></i></a></li>
+                <li><a href="cart.html"><i class="bi bi-bag"></i></a></li>
+            </ul>
+    </nav>
+    <ul class="nav">
+        <li>
+            <a href="#">GIFTS ▼</a>
+                <ul class="dropdown">
+                     <table>
+                        <tr>
+                            <th>NEW ARRIVALS</th>
+                            <th>GIFTS BY PERSON</th>
+                            <th>GIFTS BY RELATIONSHIP</th>
+                            <th>GIFTS BY OCCASION</th>
+                            <th>GIFTS BY PRICE</th>
+                        </tr>
+                        <tr>
+                            <td>GIFTS BY PERSON</td>
+                            <td>GIFTS FOR FRIENDS</td>
+                            <td>GIFTS FOR MOM</td>
+                            <td>BIRTHDAY GIFTS</td>
+                            <td>LUXURY GIFTS</td>
+                        </tr>
+                        <tr>
+                            <td>GIFTS FOR HIM</td>
+                            <td>GIFTS FOR HUSBAND</td>
+                            <td>GIFTS FOR DAD</td>
+                            <td>ANNIVERSARY GIFTS</td>
+                            <td>GIFTS UNDER 1000</td>
+                        </tr>
+                        <tr>
+                            <td>GIFTS FOR HER</td>
+                            <td>GIFTS FOR WIFE</td>
+                            <td>GIFTS FOR BROTHER</td>
+                            <td>HOUSE WARMING GIFTS</td>
+                            <td>GIFTS UNDER 500</td>
+                        </tr>
+                        <tr>
+                            <td>GIFTS FOR KIDS</td>
+                            <td>COUPLE GIFTS</td>
+                            <td>GIFTS FOR SISTER</td>
+                            <td>RETURN GIFTS</td>
+                            <td>GIFTS UNDER 300</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td>GIFTS FOR TEACHER</td>
+                            <td>WOMEN'S DAY GIFTS</td>
+                            <td></td>
+                        </tr>
+                    </table>      
+                </ul>
+        </li>
+        <li>
+            <a href="#">SHOP BY CATEGORY▼</a>
+            <ul class="dropdown">
+                <li><a href="#">ALL STATIONARY</a></li>
+                <li><a href="#">PEN AND HIGHLITER</a></li>
+                <li><a href="#">DESK LAMPS</a></li>
+                <li><a href="#">SHARPNERS</a></li>
+                <li><a href="#">ERASERS</a></li>
+                <li><a href="#">GIFT HAMPER</a></li>
+            </ul>
+        </li>
+        <li><a href="#">HOME DECOR</a></li>
+        <li>
+            <a href="#">STATIONARY LOVE▼</a>
+            <ul class="dropdown">
+                <li><a href="#">ACTION FIGURE</a></li>
+                <li><a href="#">ANIME GIFTS</a></li>
+                <li><a href="#">SIPPERS</a></li>
+                <li><a href="#">BOTTLES</a></li>
+                <li><a href="#">LAMPS</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">SHOW ME ALL</a></li>
+    </ul><hr>
+    <h1>MOST POPULAR</h1>
+    <p class="underline">CONTINUE SHOPPING</p>
+    <table>
+        <tr>
+            <td>PRODUCT</td>
+            <td></td>
+            <td>QUANTITY</td>
+            <td>TOTAL</td>
+            <td>PRICE</td>
+        </tr>
+        
+        <tr>
+            <td>
+                <img src="images/kawaii gel pen.webp" alt="kawaii gel pen">
+            </td>
+            <td>
+                <p>KAWAII GEL PEN SET</p>
+                <p>COLOR:PURPLE</p>
+                <P class="underline1">REMOVE</P>
+            </td>
+            <td>RS 349</td>
+            <td><button>1</button></td>
+            <td>RS 349</td>
+
+        </tr>
+    </table><hr>
+    <div class="order">
+        <div class="row">
+        <div class="textarea">
+            <label for="orderNote">ADD A NOTE TO YOUR ORDER</label><br>
+            <textarea id="orderNote" rows="4"></textarea>
+        </div>
+        </div>
+        <div class="row">
+            <div class="subtotal">
+                <div class="order">
+                <div class="row"><P>SUBTOTAL</P></div>
+                
+                <div class="row"><p> RS 349</p></div>
+            </div>
+            <p>TAXES AND SHIPPING CALCULATE AT CHECKOUT</p>
+            <a href="buynow.html"><button class="checkout">CHECKOUT</button></a>
+            </div>
+        </div>
+    </div>
+    <footer class="footer-rows">
+  <div class="footer-row">
+    <h3>QUICK LINKS</h3>
+    <ul>
+        <li>SEARCH</li>
+        <li>CONTACT US</li>
+        <li>TINYMINYMO-VISIT OUT STORE</li>
+        <li>ABOUT US</li>
+        <li>SHIPPING POLICY</li>
+        <li>RETURNS & REFUND</li>
+        <li>PRIVACY POLICY</li>
+        <li>TERMS OF SERVICE</li>
+    </ul>
+  </div>
+
+  <div class="footer-row">
+    <h3>REACH OUT TO US</h3>
+    <ul>
+        <li>+91-7834891711</li>
+        <li>SUPPORT@TINYMINYMO.COM</li>
+    </ul>
+  </div>
+
+  <div class="footer-row">
+    <h3>CATEGORIES</h3>
+    <ul>
+      <li>GIFTS</li>
+      <li>SHOP BY CATEGORY</li>
+      <li>HOME DECOR</li>
+      <li>HOME & PERSONAL</li>
+      <li>STATIONARY</li>
+      <li>BAR & KITCHEN</li>
+      <li>OUT OF THE BOX</li>
+      <li>TECH ESSENTIALS</li>
+      <li>SHOW ME ALL</li>
+    </ul>
+  </div>
+
+  <div class="footer-row">
+    <h3>SHOP BY CATEGORY</h3>
+    <ul>
+      <li>UNICORN LOVE</li>
+      <li>COUPLE GIFTS</li>
+      <li>GIFTS FOR HIM</li>
+      <li>GIFTS FOR HER</li>
+      <li>TOP SELLING PRODUCTS</li>
+      <li>SUPERHERO FANS</li>
+    </ul>
+  </div>
+</footer><hr>
+<div class="bottom">
+    <i class="bi bi-facebook"></i>
+    <i class="bi bi-instagram"></i>
+</div>
+</body>
+</html>

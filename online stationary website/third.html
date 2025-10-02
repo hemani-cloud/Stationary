@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <style>
+              body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar ul{
+    list-style: none;
+}
+.navbar li{
+    list-style: none;
+}
+/* Navigation Bar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.logo img{
+  width: 100px;
+  height: 100px;
+  border-radius: 100px;
+  border:3px solid lightblue;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  font-weight: bold;
+  color: black;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+  font-size: 30px;
+  transition: color 0.3s ease;
+}
+
+.nav-links1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  font-weight: bold;
+  color: black;
+}
+
+ .nav-links ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+.nav-links li{
+     list-style: none;
+}
+    .nav {
+      display: flex;
+      text-align: center;
+      justify-content: center;
+      align-items: center;
+      font-size: 20px
+    }
+
+    .nav li {
+        list-style: none;
+      position: relative;
+    }
+
+    .nav a {
+      display: block;
+      font-weight: bold;
+      color:black;
+      padding: 12px 20px;
+      text-decoration: none;
+    }
+    /* Dropdown styling */
+    .dropdown {
+      display: none;
+      position: absolute;
+      background-color: antiquewhite;
+      top: 100%;
+      left: 0;
+      min-width: 160px;
+      z-index: 1;
+    }
+
+    .dropdown a {
+      padding: 10px 15px;
+    }
+
+    .nav li:hover .dropdown {
+      display: block;
+    }
+     .two-container {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    padding: 20px;
+    flex-wrap: wrap; /* Makes it responsive */
+  }
+
+  .col {
+    justify-content: center;
+    align-items: center;
+    flex: 1; /* Equal width */
+    min-width: 250px; /* Prevents squishing on small screens */
+    padding: 15px;
+    border-radius: 8px;
+  }
+.col select{
+    text-align: center;
+    width: 200px;
+    height: 40px;
+}
+/*Setting Basic Dimensions to give 
+    gallery view */
+.container {
+    margin: 0 auto;
+    width: 90%;
+}
+
+.main_view {
+    width: 80%;
+    height: 25rem;
+}
+
+.main_view img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.side_view {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.side_view img {
+    width: 9rem;
+    height: 7rem;
+    object-fit: cover;
+    cursor: pointer;
+    margin: 0.5rem;
+}
+.btn{
+    width: 30px;
+    font-weight: bold;
+    padding: 10px;
+    margin-left: 50px;
+    text-align: center;
+}
+.btn1{
+    width: 80%;
+    margin: 15px;
+    height: 50px;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+.btn2{
+    width: 80%;
+    height: 50px;
+    font-size: 20px;
+    margin: 15px;
+    font-weight: bold;
+    color: aliceblue;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color: #65455B;
+}
+.sales{
+    box-shadow: 5px 5px 5px grey;
+    width: 400px;
+    margin: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.three-columns {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.column {
+  flex: 1;
+  background-color: #f0f0f0;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.rating-breakdown {
+  max-width: 400px;
+  margin: 1rem auto;
+  font-family: sans-serif;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.rating-row span:first-child {
+  width: 60px;
+}
+
+.bar {
+  flex: 1;
+  height: 10px;
+  background: #eee;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: #373937;
+  transition: width 0.5s ease;
+}
+.rating-row span{
+    color: green;
+    font-size: 20px;
+}
+.review{
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+}
+.ratings{
+    font-size: 20px;
+}
+/* General body styling */
+    .card-body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap:30px;
+      background-color: #f4f4f4;
+    }
+
+    /* Card container styling */
+    .card {
+      width: 500px;
+      height: 500px;
+      background-color: #E6E6FA;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    /* Hover effect for the card */
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Image styling */
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    /* Card content styling */
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-title {
+      font-size: 1.5em;
+      margin: 0 0 10px;
+      color: #3a3a61;
+    }
+
+    .card-description {
+      font-size: 1em;
+      color: black;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .card-description1 {
+      font-size: 1em;
+      text-decoration:line-through;
+      color: black;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .footer-rows {
+    display: flex;
+    justify-content: center;
+    
+    gap:40px;
+  padding: 2rem;
+
+}
+
+.footer-row {
+  margin-bottom: 2rem;
+}
+
+.footer-row h3 {
+ 
+  margin-bottom: 1rem;
+  
+}
+
+.footer-row ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-row ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-row ul li a {
+  text-decoration: none;
+  color: #555;
+}
+
+.footer-row ul li a:hover {
+  color: #4a90e2;
+}
+
+.footer-row p {
+  margin: 0.5rem 0;
+  color: #555;
+}
+.bottom{
+    margin: 20px;
+    font-size: 20px;
+    padding: 30px;
+    text-align: right;
+}
+/* Popup Overlay */
+.popup1 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  z-index: 1000;
+}
+
+.popup1:target {
+  display: block;
+}
+
+/* Popup Box */
+.popup-content1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+  position: relative;
+}
+
+/* Close Button (Top Right) */
+.close-btn1 {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: #333;
+}
+.cart-page {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+.cart-item1 {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-item1 img {
+  width: 80px;
+  border-radius: 8px;
+}
+
+.item-details {
+  flex: 1;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.quantity-control input {
+  width: 40px;
+  text-align: center;
+}
+
+.remove-btn {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.open-btn {
+  padding: 0.75rem 1.5rem;
+  
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Popup Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Popup Box */
+.popup-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100vw;
+    height: 50%;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #333;
+}
+
+/* Search Bar */
+.search-bar {
+  width: 100%;
+  padding: 20px;
+  height: 70px;
+  margin-top: 1rem;
+  border: 1px solid #131111;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: bold;
+}
+    </style>
+</head>
+<body>
+     <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/stationarylogo.jpeg" alt="stationarylogo">
+            </a>
+            
+        </div>
+        <h1>TINYMINISO</h1>
+            <ul class="nav-links">
+                <li><a href="signin.html"><i class="bi bi-person"></i></a></li>
+                    <li><a onclick="openPopup()" class="open-btn"><i class="bi bi-search"></i></a></li>
+                <li><a href="cart.html"><i class="bi bi-bag"></i></a></li>
+            </ul>
+    </nav>
+    <!-- Popup Modal -->
+<div id="popup-modal" class="popup-overlay">
+  <div class="popup-content">
+    <button class="close-btn" onclick="closePopup()">×</button>
+    <h2>Search</h2>
+    <input type="text" placeholder="Search" class="search-bar">
+    
+  </div>
+</div>
+    <ul class="nav">
+        <li>
+            <a href="#">GIFTS ▼</a>
+                <ul class="dropdown">
+                     <table>
+                        <tr>
+                            <th>NEW ARRIVALS</th>
+                            <th>GIFTS BY PERSON</th>
+                            <th>GIFTS BY RELATIONSHIP</th>
+                            <th>GIFTS BY OCCASION</th>
+                            <th>GIFTS BY PRICE</th>
+                        </tr>
+                        <tr>
+                            <td>GIFTS BY PERSON</td>
+                            <td>GIFTS FOR FRIENDS</td>
+                            <td>GIFTS FOR MOM</td>
+                            <td>BIRTHDAY GIFTS</td>
+                            <td>LUXURY GIFTS</td>
+                        </tr>
+                        <tr>
+                            <td>GIFTS FOR HIM</td>
+                            <td>GIFTS FOR HUSBAND</td>
+                            <td>GIFTS FOR DAD</td>
+                            <td>ANNIVERSARY GIFTS</td>
+                            <td>GIFTS UNDER 1000</td>
+                        </tr>
+                        <tr>
+                            <td>GIFTS FOR HER</td>
+                            <td>GIFTS FOR WIFE</td>
+                            <td>GIFTS FOR BROTHER</td>
+                            <td>HOUSE WARMING GIFTS</td>
+                            <td>GIFTS UNDER 500</td>
+                        </tr>
+                        <tr>
+                            <td>GIFTS FOR KIDS</td>
+                            <td>COUPLE GIFTS</td>
+                            <td>GIFTS FOR SISTER</td>
+                            <td>RETURN GIFTS</td>
+                            <td>GIFTS UNDER 300</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td>GIFTS FOR TEACHER</td>
+                            <td>WOMEN'S DAY GIFTS</td>
+                            <td></td>
+                        </tr>
+                    </table>      
+                </ul>
+        </li>
+        <li>
+            <a href="#">SHOP BY CATEGORY▼</a>
+            <ul class="dropdown">
+                <li><a href="#">ALL STATIONARY</a></li>
+                <li><a href="#">PEN AND HIGHLITER</a></li>
+                <li><a href="#">DESK LAMPS</a></li>
+                <li><a href="#">SHARPNERS</a></li>
+                <li><a href="#">ERASERS</a></li>
+                <li><a href="#">GIFT HAMPER</a></li>
+            </ul>
+        </li>
+        <li><a href="#">HOME DECOR</a></li>
+        <li>
+            <a href="#">STATIONARY LOVE▼</a>
+            <ul class="dropdown">
+                <li><a href="#">ACTION FIGURE</a></li>
+                <li><a href="#">ANIME GIFTS</a></li>
+                <li><a href="#">SIPPERS</a></li>
+                <li><a href="#">BOTTLES</a></li>
+                <li><a href="#">LAMPS</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">SHOW ME ALL</a></li>
+    </ul>
+    <div class="two-container">
+        <div class="col" style="text-align: center;">
+              <!-- Container for our gallery -->
+            <div class="container">
+                <!-- Main view of our gallery -->
+                <div class="main_view">
+                    <img src="images/kawaiipen.jpg" id="main" alt="IMAGE">
+                </div>
+
+                <!-- All images with side view -->
+                <div class="side_view">
+                    <img src="images/kawaii brown.webp" onclick="change(this.src)">
+                    <img src="images/kawaii green.webp" onclick="change(this.src)">
+                    <img src="images/kawaii pink.webp" onclick="change(this.src)">
+                    <img src="images/kawaii purple.webp" onclick="change(this.src)">
+                </div>
+                <div class="sales">
+                    <img src="images/saleoffer.png" alt="offer">
+                </div>
+            </div>
+           
+        </div>
+        <div class="col">
+            <h3>kawaii Gel Pen Set</h3>
+            <h3>4.5 ★★★★★</h3>
+            <h3>Rs.349 <s>Rs.499.00</s></h3>
+            <p>SHIPPING CALCULATEED AT CHECKOUT</p>
+            <label for="color">COLOR</label><br>
+            <select id="color" name="color">
+                <option value="pink">PINK</option>
+                <option value="purple">PURPLE</option>
+                <option value="green">GREEN</option>
+                <option value="blue">BLUE</option>
+            </select>
+            <p>QUANTITY</p><br>
+            <button class="btn">1</button><br>
+            
+            <a href="#popup1" class="open-btn">
+                <button class="btn1">ADD TO CART</button><br>
+            </a>
+            <a href="buynow.html">
+            <button class="btn2">BUY NOW</button>
+            </a>
+            <p>The Kawaii Gel Pen Set is crafted from high-quality, premium materials, ensuring a smooth and enjoyable writing experience. These pens are built to last and designed for everyday use, providing consistent ink flow and reliability. Whether you’re using them for work, school or creative activities, these pens stand out as a top choice for your stationery needs.</p>
+            <h3>PRODUCT SPECIFICATION </h3>
+            <ul class="description">
+                <li>Material:ABS</li>
+                <li>INK Color:Black</li>
+                <li>Type:Gel Pen</li>
+                <li>Colors: Pink, Brown, Purple, Green and Sky Blue</li>
+                <li>Writing Point: 0.5mm</li>
+                <li>Set of 5</li>
+                <li>Sold Individually</li>
+            </ul>
+            <p>The kawaii Gel Pen Set destined to impress,and priced at only Rs.349.00,for a limited time.</p>
+            <p>Invertory Last Updated jun 14,2025</p>
+        </div>
+    </div>
+    <h1>CUSTOMER REVIEW</h1>
+    <div class="three-columns">
+        <div class="column">
+            <span style="color: green;">★★★★★ </span><span>5 OUT OF 5</span>
+            <p>BASED ON 1 REVIEW</p>
+        </div>
+        <div class="column">
+            <div class="rating-breakdown">
+  <div class="rating-row">
+    <span>★★★★★</span>
+    <div class="bar"><div class="fill" style="width: 100%;"></div></div>
+    <span>1</span>
+  </div>
+  <div class="rating-row">
+    <span>★★★★★</span>
+    <div class="bar"><div class="fill" style="width: 100%;"></div></div>
+    <span>0</span>
+  </div>
+  <div class="rating-row">
+    <span>★★★★★</span>
+    <div class="bar"><div class="fill" style="width: 100%;"></div></div>
+    
+    <span>0</span>
+  </div>
+  <div class="rating-row">
+    <span>★★★★★</span>
+    <div class="bar"><div class="fill" style="width: 100%;"></div></div>
+    <span>0</span>
+  </div>
+  <div class="rating-row">
+    <span>★★★★★</span>
+    <div class="bar"><div class="fill" style="width: 100%;"></div></div>
+    <span>0</span>
+  </div>
+</div>
+        </div>
+        <div class="column">
+            <button class="review">WRITE REVIEW</button>
+        </div>
+    </div><hr>
+    <p style="font-size: 20px;">MOST RECENT</p>
+    <hr>
+    <div class="ratings">
+        <p style="color: green; font-size: 20px;">★★★★★</p>
+        <p><i class="bi bi-person"></i> SOUMI VERIFIED</p><p style="text-align: right;">04/19/2025</p>
+        <p>Good quality ink and smooth grip!</p>
+        <p>It looks aesthetic and I was able to write very smoothly with it. Would definitely recommend others to buy the set.</p>
+    </div>
+       <!-- Trigger Button -->
+
+
+<!-- Popup Window -->
+<div id="popup1" class="popup1">
+  <div class="popup-content1">
+    <a href="#" class="close-btn1">&times;</a>
+    <h2>JUST ADDED TO CART</h2>
+    <a href="#" class="close-btn1">X</a>
+    <div class="cart-item1">
+      <img src="images/kawaii purple.webp" alt="Product image">
+      <div class="item-details">
+        <h4>KAWAII GEL PEN SET</h4><span>QTY:1</span>
+        <p>COLOR:PURPLE</p>
+        
+      </div>
+    </div>
+    <button class="remove-btn">VIEW CART (1)</button><br><br>
+    <a style="color: black;" href="#">CONTINUE SHOPPING</a>
+    
+  </div>
+</div>
+
+    <h1 style="text-align: center;">YOU MAY ALSO LIKE</h1>
+      <div class="card-body">
+    
+  <!-- Card structure -->
+<div class="card">
+    <img src="images/pecilpouch.webp" alt="Card Image">
+    <div class="card-content">
+      <h2 class="card-title">MULTI COMPARTMENT KAWAII PENCIL POUCH</h2>
+      <p class="card-description">SAL PRICE RS.499.00</p>
+      <p class="card-description1">REGULAR PRICE RS.599.00</p>
+    </div>
+  </div>
+   <div class="card">
+    <img src="images/tape dispenser.webp" alt="Card Image">
+    <div class="card-content">
+      <h2 class="card-title">SANRIO TAPE DISPENSER</h2>
+      <p class="card-description">SAL PRICE RS.499.00</p>
+      <p class="card-description1">REGULAR PRICE RS.599.00</p>
+    </div>
+  </div>
+    <div class="card">
+    <img src="images/pocket dairy.jpg" alt="Card Image">
+    <div class="card-content">
+      <h2 class="card-title">MINI KEYCHAIN POCKET DIARY</h2>
+      <p class="card-description">SAL PRICE RS.175.00</p>
+      <p class="card-description1">REGULAR PRICE RS.249.00</p>
+    </div>
+  </div>
+  </div>   <footer class="footer-rows">
+  <div class="footer-row">
+    <h3>QUICK LINKS</h3>
+    <ul>
+        <li>SEARCH</li>
+        <li>CONTACT US</li>
+        <li>TINYMINYMO-VISIT OUT STORE</li>
+        <li>ABOUT US</li>
+        <li>SHIPPING POLICY</li>
+        <li>RETURNS & REFUND</li>
+        <li>PRIVACY POLICY</li>
+        <li>TERMS OF SERVICE</li>
+    </ul>
+  </div>
+
+  <div class="footer-row">
+    <h3>REACH OUT TO US</h3>
+    <ul>
+        <li>+91-7834891711</li>
+        <li>SUPPORT@TINYMINYMO.COM</li>
+    </ul>
+  </div>
+
+  <div class="footer-row">
+    <h3>CATEGORIES</h3>
+    <ul>
+      <li>GIFTS</li>
+      <li>SHOP BY CATEGORY</li>
+      <li>HOME DECOR</li>
+      <li>HOME & PERSONAL</li>
+      <li>STATIONARY</li>
+      <li>BAR & KITCHEN</li>
+      <li>OUT OF THE BOX</li>
+      <li>TECH ESSENTIALS</li>
+      <li>SHOW ME ALL</li>
+    </ul>
+  </div>
+
+  <div class="footer-row">
+    <h3>SHOP BY CATEGORY</h3>
+    <ul>
+      <li>UNICORN LOVE</li>
+      <li>COUPLE GIFTS</li>
+      <li>GIFTS FOR HIM</li>
+      <li>GIFTS FOR HER</li>
+      <li>TOP SELLING PRODUCTS</li>
+      <li>SUPERHERO FANS</li>
+    </ul>
+  </div>
+</footer>
+<div class="bottom">
+    <i class="bi bi-facebook"></i>
+    <i class="bi bi-instagram"></i>
+</div>
+       
+       <script>
+      const change = src => {
+    document.getElementById('main').src = src
+}
+    </script>
+    <script>
+  function openPopup() {
+    document.getElementById('popup-modal').style.display = 'flex';
+  }
+
+  function closePopup() {
+    document.getElementById('popup-modal').style.display = 'none';
+  }
+</script>
+</body>
+</html>
